@@ -12,11 +12,11 @@ A record of the devices I have used, owned, and lost. I love all of them.
 4. Realme Neo 7 (12GB / 256GB)
 5. iPad (9th generation, 64GB)
 6. iPad mini (5th generation, 64GB)
-7. Kindle Paperwhite 2
+7. Kindle Paperwhite 3
 8. [TU40 (keyboard)](../posts/my-40-percent-keyboard/)
 9. Edifier W820NB
 10. Vivo TWS 4
-11. OPPO Enco Air 3
+11. OPPO Enco Air 4
 12. Xiaomi Smart Band 10 NFC
 13. Nektar SE25
 
@@ -33,6 +33,7 @@ A record of the devices I have used, owned, and lost. I love all of them.
 9. 魅蓝 Metal
 10. OPPO R9 Plus
 11. Nintendo Game Boy Advance
+12. Kindle Paperwhite 2
 
 ## Past
 1. Samsung (Unknown model)
@@ -47,6 +48,8 @@ A record of the devices I have used, owned, and lost. I love all of them.
 10. 网易云音乐 ME01TWS ×2
 11. Redmi AirDots 3 Pro
 12. Apple Watch Series 7 (45mm)
+13. OPPO Enco Air 3
+14. OPPO Enco Air 4
 
 ## Photo
 
