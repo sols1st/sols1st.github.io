@@ -8,17 +8,18 @@ A record of the devices I have used, owned, and lost. I love all of them.
 ## Active
 1. MacBook Air (M4, 16GB / 256GB)
 2. RedmiBook 15 Pro (2022, Ryzen 7 6800H, 16GB / 512GB)
-3. Intel NUC 7 i7BNHXGL
-4. Realme Neo 7 (12GB / 256GB)
-5. iPad (9th generation, 64GB)
-6. iPad mini (5th generation, 64GB)
-7. Kindle Paperwhite 3
-8. [TU40 (keyboard)](../posts/my-40-percent-keyboard/)
-9. Edifier W820NB
-10. Vivo TWS 4
-11. OPPO Enco Air 4
-12. Xiaomi Smart Band 10 NFC
-13. Nektar SE25
+3. MacBook (2016, 8GB / 256GB)
+4. Intel NUC 7 i7BNHXGL
+5. Realme Neo 7 (12GB / 256GB)
+6. iPad (9th generation, 64GB)
+7. iPad mini (5th generation, 64GB)
+8. Kindle Paperwhite 3
+9. [TU40 (keyboard)](../posts/my-40-percent-keyboard/)
+10. Edifier W820NB
+11. Vivo TWS 4
+12. OPPO Enco Air 4
+13. Xiaomi Smart Band 10 NFC
+14. Nektar SE25
 
 ## Inactive
 
